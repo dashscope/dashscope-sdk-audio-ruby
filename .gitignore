@@ -1,0 +1,8 @@
+vendor/
+tmp/
+*.pcm
+*.wav
+*.mp3
+Gemfile.lock
+.pkg/
+dist/
